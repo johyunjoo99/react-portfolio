@@ -364,7 +364,7 @@ footer{
         gap: 15px;
 
         a{
-            width: 135px;
+            width: 160px;
             height: var(--navH);
             display: inline-flex;
             justify-content: center;
@@ -474,7 +474,7 @@ footer{
 
         .button{
             a{
-                width: 125px;
+                width: 155px;
             }
         }
 
@@ -499,6 +499,12 @@ footer{
         .line02{
             flex-direction: column;
             align-items: unset;
+        }
+
+        .button{
+            a{
+                width: 150px;
+            }
         }
 
         address{
